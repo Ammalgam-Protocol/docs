@@ -1,5 +1,5 @@
 # PairBeaconProxy
-[Git Source](https://github.com/Ammalgam-Protocol/core-v1/blob/539fb3333b1a5bdb57027ffabb33730a0eae663d/contracts/proxy/PairBeaconProxy.sol)
+[Git Source](https://github.com/Ammalgam-Protocol/core-v1/blob/81a4410cd8da31a9406ba76321043db37479c12c/contracts/proxy/PairBeaconProxy.sol)
 
 **Inherits:**
 BeaconProxy
@@ -49,17 +49,6 @@ function _fallback() internal override;
 function _initialize(
     address beaconImplementation
 ) external;
-```
-
-### _staticCall
-
-Adapted version of OZ Proxy._delegate()
-
-
-```solidity
-function _staticCall(
-    address implementation
-) internal virtual;
 ```
 
 ### _setImplementation

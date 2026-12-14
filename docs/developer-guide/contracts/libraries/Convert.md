@@ -1,18 +1,18 @@
 # Convert
-[Git Source](https://github.com/Ammalgam-Protocol/core-v1/blob/539fb3333b1a5bdb57027ffabb33730a0eae663d/contracts/libraries/Convert.sol)
+[Git Source](https://github.com/Ammalgam-Protocol/core-v1/blob/81a4410cd8da31a9406ba76321043db37479c12c/contracts/libraries/Convert.sol)
 
 
 ## Functions
 ### toLiquidityAssets
 
+Converts deposit L-assets into reserve X/Y-assets for a burn payout.
+
 
 ```solidity
 function toLiquidityAssets(
-    uint256 liquidityShares,
+    uint256 liquidityAssets,
     uint256 reservesAssets,
-    uint256 activeLiquidityAssets,
-    uint256 depositLiquidityAssets,
-    uint256 depositLiquidityShares
+    uint256 activeLiquidityAssets
 ) internal pure returns (uint256);
 ```
 
